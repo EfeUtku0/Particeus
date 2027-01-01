@@ -1,5 +1,3 @@
-![Particeus: size, aspect ratio and morphology of your particles, straight from the SEM image](docs/banner.webp)
-
 # Particeus
 
 Particeus is a desktop application that finds, measures and classifies the
@@ -7,7 +5,7 @@ particles in scanning electron microscopy (SEM) images. It gives the size and
 shape of every measured particle, the size distribution of the whole image, and
 the data behind it. No coding is needed.
 
-[Features](#features) · [Availability](#availability) · [How to cite](#how-to-cite)
+[Features](#features) · [Availability](#availability) · [Contact](#contact) · [How to cite](#how-to-cite)
 
 ![The Particeus window: particles coloured by morphology, with the size distribution of each class](docs/app.webp)
 
@@ -92,8 +90,13 @@ Particeus is under active development, and a paper describing the method is in
 preparation. The application and its source code will be released together with
 the paper. This page shows what it does until then.
 
-If you would like to try it on your own images before that, please open an
-[issue](https://github.com/EfeUtku0/Particeus/issues).
+If you would like to try it on your own images before that, please get in touch.
+
+## Contact
+
+Questions and feedback are welcome at
+[eu.ozdd@gmail.com](mailto:eu.ozdd@gmail.com), or as an
+[issue](https://github.com/EfeUtku0/Particeus/issues) on this page.
 
 ## Good to know
 

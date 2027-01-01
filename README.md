@@ -10,7 +10,7 @@ it earlier on your own images, [get in touch](#contact).
 
 [Features](#features) · [Availability](#availability) · [Contact](#contact) · [How to cite](#how-to-cite)
 
-![The Particeus window: particles coloured by morphology, with the size distribution of each class](docs/app.webp)
+![The Particeus window: particles coloured by morphology, with the size distribution of each class](docs/window.webp)
 
 ## Why Particeus
 

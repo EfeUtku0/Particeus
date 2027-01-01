@@ -32,7 +32,7 @@ The diameters of a few particles, and the values of the whole image beside them.
 D10, D50 and D90 are the sizes that 10, 50 and 90 % of the particles are smaller
 than. Sizes need no classes. Morphology is an extra you can turn off.
 
-## Charts
+## Morphology charts (optional)
 
 ![Three charts of the same particles: count, share and volume by class](docs/charts.webp)
 

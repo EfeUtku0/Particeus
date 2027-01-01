@@ -1,4 +1,4 @@
-![Particeus: size, aspect ratio and morphology of your particles, straight from the SEM image](docs/social-preview.png)
+![Particeus: size, aspect ratio and morphology of your particles, straight from the SEM image](docs/banner.webp)
 
 # Particeus
 
@@ -9,7 +9,7 @@ the data behind it. No coding is needed.
 
 [Features](#features) · [Availability](#availability) · [How to cite](#how-to-cite)
 
-![The Particeus window: particles coloured by morphology, with the size distribution of each class](docs/app.png)
+![The Particeus window: particles coloured by morphology, with the size distribution of each class](docs/app.webp)
 
 ## Why Particeus
 
@@ -20,7 +20,7 @@ so the distribution rests on the whole image and someone else can reproduce it.
 
 ## From image to result
 
-![The same particles three times: the original image, with sizes, and coloured by morphology](docs/readings.jpg)
+![The same particles three times: the original image, with sizes, and coloured by morphology](docs/readings.webp)
 
 The same particles three times: as they came from the microscope, with their
 sizes, and coloured by morphology. The dimmed particles are mostly hidden or cut
@@ -28,7 +28,7 @@ by the frame, so they are left out of the statistics.
 
 ## Charts
 
-![Three charts of the same particles: count, share and volume by class](docs/charts.png)
+![Three charts of the same particles: count, share and volume by class](docs/charts.webp)
 
 - **Count.** How many particles there are of each size, split by class.
 - **Share.** Which class dominates at which size.
@@ -42,9 +42,9 @@ the mean, standard deviation, D10, D50 and D90 of each class.
 
 | | | |
 |---|---|---|
-| ![Diameters in nanometres](docs/tool-diam.jpg) | ![Circularity values](docs/tool-circ.jpg) | ![Aspect ratio values](docs/tool-aspect.jpg) |
+| ![Diameters in nanometres](docs/tool-diam.webp) | ![Circularity values](docs/tool-circ.webp) | ![Aspect ratio values](docs/tool-aspect.webp) |
 | **Diameter** of any particle you click | **Circularity**, 1 for a perfect circle | **Aspect ratio**, width over length |
-| ![Certainty percentages](docs/tool-cert.jpg) | ![A ruler across the image](docs/tool-ruler.jpg) | ![A figure label on the image](docs/tool-text.jpg) |
+| ![Certainty percentages](docs/tool-cert.webp) | ![A ruler across the image](docs/tool-ruler.webp) | ![A figure label on the image](docs/tool-text.webp) |
 | **Certainty** of the morphology class | **Ruler** between any two points | **Text** for figure labels |
 
 ## Features
@@ -65,7 +65,7 @@ the mean, standard deviation, D10, D50 and D90 of each class.
 - **Export.** Images and charts as PNG, TIFF or PDF, and an Excel workbook with
   every particle.
 
-![The class settings and the export window](docs/dialogs.png)
+![The class settings and the export window](docs/dialogs.webp)
 
 Everything runs on your own computer. Images are never uploaded, moved or
 changed.

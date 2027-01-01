@@ -26,7 +26,7 @@ by the frame, so they are left out of the statistics.
 
 ## Size values
 
-![An image with the diameters of some particles, and its size distribution with the mean, standard deviation, D10, D50 and D90](docs/sizes.webp)
+![An image with the diameters of some particles, and its size distribution with the mean, standard deviation, D10, D50 and D90](docs/size-values.webp)
 
 The diameters of a few particles, and the values of the whole image beside them.
 D10, D50 and D90 are the sizes that 10, 50 and 90 % of the particles are smaller

@@ -26,12 +26,11 @@ by the frame, so they are left out of the statistics.
 
 ## Size values
 
-![Mean size, standard deviation, D10, D50 and D90 of all particles, and the same values for each class](docs/sizes.webp)
+![An image with the diameters of some particles, and its size distribution with the mean, standard deviation, D10, D50 and D90](docs/sizes.webp)
 
-On the left, all measured particles of five images together. On the right, the
-same values for each class. D10, D50 and D90 are the sizes that 10, 50 and 90 %
-of the particles are smaller than. The ± beside the mean is its standard error
-across the images.
+The diameters of a few particles, and the values of the whole image beside them.
+D10, D50 and D90 are the sizes that 10, 50 and 90 % of the particles are smaller
+than. Sizes need no classes. Morphology is an extra you can turn off.
 
 ## Charts
 

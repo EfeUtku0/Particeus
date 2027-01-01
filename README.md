@@ -40,12 +40,28 @@ the mean, standard deviation, D10, D50 and D90 of each class.
 
 ## Tools
 
-| | | |
-|---|---|---|
-| ![Diameters in nanometres](docs/tool-diam.webp) | ![Circularity values](docs/tool-circ.webp) | ![Aspect ratio values](docs/tool-aspect.webp) |
-| **Diameter** of any particle you click | **Circularity**, 1 for a perfect circle | **Aspect ratio**, width over length |
-| ![Certainty percentages](docs/tool-cert.webp) | ![A ruler across the image](docs/tool-ruler.webp) | ![A figure label on the image](docs/tool-text.webp) |
-| **Certainty** of the morphology class | **Ruler** between any two points | **Text** for figure labels |
+<table>
+<tr>
+<td width="33%"><img src="docs/tool-diam.webp" alt="Diameters in nanometres" width="100%"></td>
+<td width="33%"><img src="docs/tool-circ.webp" alt="Circularity values" width="100%"></td>
+<td width="33%"><img src="docs/tool-aspect.webp" alt="Aspect ratio values" width="100%"></td>
+</tr>
+<tr>
+<td><b>Diameter</b> of any particle you click</td>
+<td><b>Circularity</b>, 1 for a perfect circle</td>
+<td><b>Aspect ratio</b>, width over length</td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/tool-cert.webp" alt="Certainty percentages" width="100%"></td>
+<td width="33%"><img src="docs/tool-ruler.webp" alt="A ruler across the image" width="100%"></td>
+<td width="33%"><img src="docs/tool-text.webp" alt="A figure label on the image" width="100%"></td>
+</tr>
+<tr>
+<td><b>Certainty</b> of the morphology class</td>
+<td><b>Ruler</b> between any two points</td>
+<td><b>Text</b> for figure labels</td>
+</tr>
+</table>
 
 ## Features
 

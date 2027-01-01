@@ -101,7 +101,7 @@ the mean, standard deviation, D10, D50 and D90 of each class.
 - **Export.** Images and charts as PNG, TIFF or PDF, and an Excel workbook with
   every particle.
 
-<img src="docs/export.webp" alt="The export window: photos, charts and an Excel workbook" width="65%">
+<img src="docs/export-window.webp" alt="The export window: photos, charts and an Excel workbook" width="65%">
 
 Everything runs on your own computer. Images are never uploaded, moved or
 changed.
